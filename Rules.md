@@ -17,7 +17,7 @@ Monsters can appear in any spot other than n°1, unless otherwise stated.
 - The bandit 👤 can only appear in spot n°1.
 - The evil wizard 🧙‍♂️ can only appear in spot n°5.
 - The necromancer 👿 always turns ALL heroes into zombies 🧟.
-- The troll 🤡 always faces a hero or an NPC.
+- The troll 🤡 is always the leftmost monster.
 - The troll 🤡 always comes with no treasure.
 - The dragon 🐲 always comes with no other monster.
 - The dragon 🐲 always comes with no coin 🟡.
