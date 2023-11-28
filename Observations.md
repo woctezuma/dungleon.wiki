@@ -11,6 +11,6 @@ To predict 🇧, the most important piece of information lies in the slot 🇦, 
 
 To predict 🇨, info is evenly contained, with more importance to neighboring slots 🇧 and 🇩, especially to 🇧.
 
-To predict 🇩, info comes rather uniformly from the other slots, with slightly more importance to neighboring slots 🇪 and 🇨, respectively.
+To predict 🇩, info comes uniformly from the other slots, with slightly more importance to neighboring slots 🇪 and 🇨, respectively.
 
 To predict 🇪, info is evenly contained, with more importance to **far** slots, respectively 🇨 and 🇦.
