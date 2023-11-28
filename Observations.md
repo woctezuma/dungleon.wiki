@@ -13,3 +13,12 @@ To predict 🇨, info is evenly contained, with more importance to neighboring s
 To predict 🇩, info comes uniformly from the other slots, with slightly more importance to neighbors 🇪 and 🇨, respectively.
 
 To predict 🇪, info is evenly contained, with more importance to **far** slots, respectively 🇨 and 🇦.
+
+## To predict 🇦
+
+### Using 🇧
+
+🇧 :ar: ➡️ ❎ 🇦 :vi:
+🇧 :wa: ➡️ 📈 🇦 :vi:
+🇧 :ma: ➡️ 📉 🇦 :th:
+🇧 :zo: ➡️ 📈 🇦 :vi:  &  ❎ 🇦 :ch:
