@@ -19,8 +19,8 @@ To predict 🇪, info is evenly contained, with more importance to **far** slots
 ### Using 🇧
 
 ```
-🇧 :ar: ➡️ ❎ 🇦 :vi:
+🇧 :ar: ➡️ 📉 🇦 :vi:
 🇧 :wa: ➡️ 📈 🇦 :vi:
-🇧 :ma: ➡️ 📉 🇦 :th:
-🇧 :zo: ➡️ 📈 🇦 :vi:  &  ❎ 🇦 :ch:
+🇧 :ma: ➡️ 📉 🇦 :vi: & 📉 🇦 :th:
+🇧 :zo: ➡️ 📈 🇦 :vi: & 📉 🇦 :ch:
 ```
