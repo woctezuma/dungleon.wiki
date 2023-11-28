@@ -1,5 +1,4 @@
 Let us consider the 5 dungeon slots: 🇦 🇧 🇨 🇩 🇪.
-
 If a slot is masked, then the 4 other slots can be used to try to predict the masked slot.
 This allows us to study the importance of each slot when it comes to predicting the content of another slot.
 
