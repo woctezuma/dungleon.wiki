@@ -7,7 +7,7 @@ This allows us to study the importance of each slot when it comes to predicting 
 
 To predict the content of slot 🇦, the most important piece of information is contained by the neighboring slot 🇧.
 
-Similarly, to predict 🇧, the most important piece of information lies in the slot 🇦, while the other neighboring slot 🇨 is far behind.
+To predict 🇧, the most important piece of information lies in the slot 🇦, while the other neighboring slot 🇨 is far behind.
 
 To predict 🇨, info is evenly contained, with more importance to neighboring slots 🇧 and 🇩, especially to 🇧.
 
