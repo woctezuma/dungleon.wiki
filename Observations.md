@@ -43,6 +43,12 @@ For instance, the leftmost part shows:
 - the "Density" for the archer in slot 🇧,
 - the "Score" for slot 🇦 given that there is an archer in slot 🇧.
 
+![Image](img/results/predict_A/view.png)
+
+Here is a close-up view of the plots for the archer.
+
+![Image](img/results/predict_A/archer.png)
+
 In this example, the negative scores are for:
 - the archer, i.e. there should not be two archers in the same dungeon,
 - the warrior, i.e. there should not be a warrior in slot 🇦, behind an archer in slot 🇧,
@@ -55,7 +61,7 @@ In this example, the positive scores are even, except for the villager, for whom
 This means that the chance to have a villager in slot 🇦, behind an archer in slot 🇧.
 This is a surprising discovery as there is no rule which would prevent this situation from happening.
 
-![Image](img/results/predict_A/view.png)
+
 
 ```
 🇧 :ar: ➡️ 📉 🇦 :vi:
