@@ -168,15 +168,25 @@ However, the presence of a coin in 🇨 makes it unlikely to have a chest in �
 
 ## To predict 🇦/🇧
 
-One can run predictions with a dataset of solutions where either the slot 🇦 or the slot 🇧 have been masked.
+One can run predictions with a dataset of solutions where either the slot 🇦 or the slot 🇧 have been masked. More simply, the dataset is the concatenation of:
+- the dataset used to predict 🇦,
+- the dataset used to predict 🇧.
 
 ### Using 🇦
+
+Here, we can check the predictions for 🇦/🇧 given that the slot 🇦 was masked (`N/A` for "**N**ot **A**vailable"). Interestingly, the highest values go to the king and the warrior.
+
+NB: it is a bit more difficult to interpret results when a **specific** slot is not masked.
 
 ![Image](img/results/predict_AB/A_NA.png)
 
 ![Image](img/results/predict_AB/A_archer.png)
 
+If there is a mage in 🇦, it is unlikely that there is a warrior in 🇦/🇧.
+
 ![Image](img/results/predict_AB/A_mage.png)
+
+If there is a warrior in 🇦, monsters are equally likely in 🇦/🇧.
 
 ![Image](img/results/predict_AB/A_warrior.png)
 
@@ -186,7 +196,13 @@ One can run predictions with a dataset of solutions where either the slot 🇦 o
 
 ## To predict 🇦/🇧/🇨/🇩/🇪 
 
-One can run predictions with a dataset of solutions where a slot has been masked, without constraining which.
+One can run predictions with a dataset of solutions where a slot has been masked, without constraining which. More simply, the dataset is the concatenation of:
+- the dataset used to predict 🇦,
+- the dataset used to predict 🇧,
+- ...
+- the dataset used to predict 🇪.
+
+To predict 🇦/🇧/🇨/🇩/🇪, the most important piece of information lies in the slot 🇦, followed by slot 🇪. The less informative slots are 🇨 and 🇩, in this order.
 
 ![Image](img/results/predict_ABCDE/summary.png)
 
@@ -196,11 +212,19 @@ One can run predictions with a dataset of solutions where a slot has been masked
 
 ![Image](img/results/predict_ABCDE/A_trim_view.png)
 
+Here, we can check the predictions for 🇦/🇧/🇨/🇩/🇪 given that the slot 🇦 was masked (`N/A` for "**N**ot **A**vailable"). Interestingly, the highest values go to the king and the warrior, once again.
+
 ![Image](img/results/predict_ABCDE/A_NA.png)
+
+In the graph below, the presence of an archer in 🇦 makes it more likely to have a mage than a warrior in 🇦/🇧/🇨/🇩/🇪, i.e. in the dungeon.
 
 ![Image](img/results/predict_ABCDE/A_trim_view_archer.png)
 
+As expected, in the graph below, the presence of a warrior in 🇦 means that there is no archer, other warrior, mage or zombie in 🇦/🇧/🇨/🇩/🇪, i.e. in the dungeon.
+
 ![Image](img/results/predict_ABCDE/A_trim_view_warrior.png)
+
+In the graph below, the presence of an mage in 🇦 does not result in a preference for an archer over a warrior in 🇦/🇧/🇨/🇩/🇪, i.e. in the dungeon.
 
 ![Image](img/results/predict_ABCDE/A_trim_view_mage.png)
 
