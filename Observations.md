@@ -32,6 +32,22 @@ To predict 🇪, info is evenly contained, with more importance to **far** slots
 
 ### Using 🇧
 
+In the graph below:
+- the dataset of solutions had the slot 🇦 masked,
+- the feature 🇧 was selected because it was deemed the most important when it comes to predicting the masked slot,
+- the bottom part with the "Density" shows the distributions of characters found in slot 🇧,
+- the top part with the "Score" shows the prediction made for slot 🇦 when the character in slot 🇧 is the one at the bottom.
+- the legend for the colors in the "Score" is shown in the rightmost part.
+
+For instance, the leftmost part shows:
+- the "Density" for the archer in slot 🇧,
+- the "Score" for slot 🇦 given that there is an archer in slot 🇧.
+
+In this example, the negative scores are for:
+- the archer, i.e. there should not be two archers in the same dungeon,
+- the warrior, i.e. there should not be a warrior in slot 🇦, behind an archer in slot 🇧,
+- the zombie, i.e. there should not be a zombie in the same dungeon as an archer.
+
 ![Image](img/results/predict_A/view.png)
 
 ```
