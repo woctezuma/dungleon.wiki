@@ -10,11 +10,19 @@ To predict the content of slot 🇦, the most important piece of information is 
 
 To predict 🇧, the most important piece of information lies in the slot 🇦, while the other neighboring slot 🇨 is far behind.
 
+![Image](img/results/predict_B/summary.png)
+
 To predict 🇨, info is evenly contained, with more importance to neighboring slots 🇧 and 🇩, especially to 🇧.
+
+![Image](img/results/predict_C/summary.png)
 
 To predict 🇩, info comes uniformly from the other slots, with slightly more importance to neighbors 🇪 and 🇨, respectively.
 
+![Image](img/results/predict_D/summary.png)
+
 To predict 🇪, info is evenly contained, with more importance to **far** slots, respectively 🇨 and 🇦.
+
+![Image](img/results/predict_E/summary.png)
 
 ## To predict 🇦
 
