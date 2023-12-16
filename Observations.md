@@ -110,4 +110,24 @@ The graph below shows the predictions for archer, warrior, mage or zombie in �
 
 ![Image](img/results/predict_B/warrior.png)
 
+## To predict 🇨 using 🇧
+
+This is the general view when it comes to predicting 🇨 using 🇧.
+
+For instance, a bat in 🇧 makes it unlikely to have a chest in 🇨.
+
+![Image](img/results/predict_C/trim_view.png)
+
+As expected, if there is an archer in 🇧, there should be a chest or a coin in 🇨.
+
+![Image](img/results/predict_C/archer.png)
+
+Surprisingly, the presence of a frog in 🇧 makes the presence of a skeleton in 🇨 unlikely.
+
+![Image](img/results/predict_C/frog.png)
+
+Surprisingly, the presence of a villager in 🇧 makes the presence of a bat in 🇨 unlikely.
+
+![Image](img/results/predict_C/villager.png)
+
 🇦 🇧 🇨 🇩 🇪
