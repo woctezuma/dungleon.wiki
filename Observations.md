@@ -168,12 +168,50 @@ However, the presence of a coin in 🇨 makes it unlikely to have a chest in �
 
 ## To predict 🇦/🇧
 
+One can run predictions with a dataset of solutions where either the slot 🇦 or the slot 🇧 have been masked.
+
 ### Using 🇦
+
+![Image](img/results/predict_AB/A_NA.png)
+
+![Image](img/results/predict_AB/A_archer.png)
+
+![Image](img/results/predict_AB/A_mage.png)
+
+![Image](img/results/predict_AB/A_warrior.png)
 
 ### Using 🇧
 
+![Image](img/results/predict_AB/B_NA.png)
+
 ## To predict 🇦/🇧/🇨/🇩/🇪 
+
+One can run predictions with a dataset of solutions where a slot has been masked, without constraining which.
+
+![Image](img/results/predict_ABCDE/summary.png)
 
 ### Using 🇦
 
+![Image](img/results/predict_ABCDE/A_view.png)
+
+![Image](img/results/predict_ABCDE/A_trim_view.png)
+
+![Image](img/results/predict_ABCDE/A_NA.png)
+
+![Image](img/results/predict_ABCDE/A_trim_view_archer.png)
+
+![Image](img/results/predict_ABCDE/A_trim_view_warrior.png)
+
+![Image](img/results/predict_ABCDE/A_trim_view_mage.png)
+
+![Image](img/results/predict_ABCDE/A_trim_view_zombie.png)
+
 ### Using 🇪 
+
+![Image](img/results/predict_ABCDE/E_view.png)
+
+![Image](img/results/predict_ABCDE/E_NA.png)
+
+![Image](img/results/predict_ABCDE/E_relic.png)
+
+![Image](img/results/predict_ABCDE/E_goblin_orc.png)
