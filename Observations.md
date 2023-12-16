@@ -28,6 +28,8 @@ To predict 🇪, info is evenly contained, with more importance to **far** slots
 
 ### Using 🇧
 
+![Image](img/results/predict_A/view.png)
+
 ```
 🇧 :ar: ➡️ 📉 🇦 :vi:
 🇧 :wa: ➡️ 📈 🇦 :vi:
