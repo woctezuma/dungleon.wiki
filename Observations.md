@@ -28,9 +28,7 @@ To predict 🇪, info is evenly contained, with more importance to **far** slots
 
 ![Image](img/results/predict_E/summary.png)
 
-## To predict 🇦
-
-### Using 🇧
+## To predict 🇦 using 🇧
 
 In the graph below:
 - the dataset of solutions had the slot 🇦 masked,
