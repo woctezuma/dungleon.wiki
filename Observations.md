@@ -130,4 +130,40 @@ Surprisingly, the presence of a villager in 🇧 makes the presence of a bat in 
 
 ![Image](img/results/predict_C/villager.png)
 
+## To predict 🇩
+
+## Using 🇪
+
+This is the general view when it comes to predicting 🇩 using 🇪.
+
+![Image](img/results/predict_D/E_view.png)
+
+## Using 🇨
+
+This is the general view when it comes to predicting 🇩 using 🇨.
+
+![Image](img/results/predict_D/C_view.png)
+
+## To predict 🇪
+
+## Using 🇦
+
+![Image](img/results/predict_E/A_view.png)
+
+## Using 🇨
+
+As expected, the presence of a dragon in 🇨 means that there is a relic in 🇪.
+
+![Image](img/results/predict_E/C_dragon.png)
+
+Interestingly, the presence of a troll in 🇨 makes it unlikely to have the evil wizard in 🇪.
+
+![Image](img/results/predict_E/C_troll_focus.png)
+
+As expected, the presence of a coin in 🇨 makes it likely to have another coin in 🇪.
+
+However, the presence of a coin in 🇨 makes it unlikely to have a chest in 🇪.
+
+![Image](img/results/predict_E/C_view_coin_focus.png)
+
 🇦 🇧 🇨 🇩 🇪
