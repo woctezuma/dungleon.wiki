@@ -82,9 +82,24 @@ However, this situation is not impossible, hence the slight positive value.
 
 ![Image](img/results/predict_A/zombie.png)
 
-```
-🇧 :ar: ➡️ 📉 🇦 :vi:
-🇧 :wa: ➡️ 📈 🇦 :vi:
-🇧 :ma: ➡️ 📈 🇦 :ki:
-🇧 :zo: ➡️ 📈 🇦 :vi: & 📉 🇦 :ch:
-```
+## To predict 🇧 using 🇦 
+
+- if there is an archer in 🇦, then a warrior is unlikely in 🇧.
+- if there is an archer in 🇦, then a mage is likely in 🇧, relatively to a second archer, a warrior and a zombie.
+
+![Image](img/results/predict_B/archer.png)
+
+![Image](img/results/predict_B/trim_archer.png)
+
+- if there is a mage in 🇦, then a villager is unlikely in 🇧.
+- if there is a mage in 🇦, then a warrior is less likely in 🇧 than an archer.
+
+![Image](img/results/predict_B/mage.png)
+
+![Image](img/results/predict_B/trim_mage.png)
+
+- if there is a warrior in 🇦, then monsters are equally likely in 🇧.
+
+![Image](img/results/predict_B/warrior.png)
+
+🇦 🇧 🇨 🇩 🇪
