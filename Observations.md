@@ -84,6 +84,14 @@ However, this situation is not impossible, hence the slight positive value.
 
 ## To predict 🇧 using 🇦 
 
+This is the general view when it comes to predicting 🇧 using 🇦.
+
+![Image](img/results/predict_B/trim_view.png)
+
+The graph below shows the predictions for archer, warrior, mage or zombie in 🇧 using an NPC (king, thief, villager, chest, coin) in 🇦.
+
+![Image](img/results/predict_B/trim_npc.png)
+
 - if there is an archer in 🇦, then a warrior is unlikely in 🇧.
 - if there is an archer in 🇦, then a mage is likely in 🇧, relatively to a second archer, a warrior and a zombie.
 
