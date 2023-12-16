@@ -228,14 +228,27 @@ In the graph below, the presence of an mage in 🇦 does not result in a prefere
 
 ![Image](img/results/predict_ABCDE/A_trim_view_mage.png)
 
+As expected, in the graph below, the presence of a zombie in 🇦 means that there is no archer, warrior, or mage in 🇦/🇧/🇨/🇩/🇪, i.e. in the dungeon. However, the presence of a zombie is possible, as can be seen with the zero-value prediction, compared to the high negative values for the other heroes.
+
 ![Image](img/results/predict_ABCDE/A_trim_view_zombie.png)
 
 ### Using 🇪 
 
 ![Image](img/results/predict_ABCDE/E_view.png)
 
+Here, we can check the predictions for 🇦/🇧/🇨/🇩/🇪 given that the slot 🇪 was masked (`N/A` for "**N**ot **A**vailable"). Interestingly, the highest values go to the relic and the dragon, followed by the evil wizard.
+
 ![Image](img/results/predict_ABCDE/E_NA.png)
 
+As expected, if there is a relic in 🇪, then a troll is unlikely in the dungeon.
+This is consistent with the rules which make the troll incompatible with treasures (relic, chest, coins).
+
+The high value for the dragon makes sense, as a dragon in slots 🇧/🇨/🇩 would mean a relic in slot 🇪. 
+
+However, the high value for the relic is difficult to understand: two relics are impossible in the same dungeon. As mentioned earlier, it is a bit more difficult to interpret results when a **specific** slot is not masked.
+
 ![Image](img/results/predict_ABCDE/E_relic.png)
+
+As expected, the presence of an orc (green) in 🇪 leads to a prediction of a goblin (pink) in the dungeon, and vice-versa, as the two monsters arise together (except if there is a mage to transform one of them into a frog).
 
 ![Image](img/results/predict_ABCDE/E_goblin_orc.png)
