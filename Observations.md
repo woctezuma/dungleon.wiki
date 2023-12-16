@@ -61,7 +61,28 @@ In this example, the positive scores are even, except for the villager, for whom
 This means that the chance to have a villager in slot 🇦, behind an archer in slot 🇧.
 This is a surprising discovery as there is no rule which would prevent this situation from happening.
 
+--
 
+A similar analysis can be performed for the mage.
+
+![Image](img/results/predict_A/mage.png)
+
+--
+
+A similar analysis can be performed for the warrior.
+
+Here, the situation where a villager lies in slot 🇦, behind a warrior in slot 🇧 is more likely than the other situations.
+
+![Image](img/results/predict_A/warrior.png)
+
+--
+
+A similar analysis can be performed for the zombie.
+
+Here, the situation where a chest lies in slot 🇦, behind a zombie in slot 🇧 is less likely than the other situations.
+However, this situation is not impossible, hence the slight positive value.
+
+![Image](img/results/predict_A/zombie.png)
 
 ```
 🇧 :ar: ➡️ 📉 🇦 :vi:
