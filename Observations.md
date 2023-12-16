@@ -5,6 +5,7 @@ This allows us to study the importance of each slot when it comes to predicting 
 ## Global
 
 To predict the content of slot 🇦, the most important piece of information is contained in the neighboring slot 🇧.
+
 This can be seen in the graph below for which:
 - the dataset of solutions had the slot 🇦 masked,
 - features 🇧, 🇨, 🇩, and 🇪 are sorted by importance when it comes to predicting the masked slot.
