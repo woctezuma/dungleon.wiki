@@ -48,6 +48,13 @@ In this example, the negative scores are for:
 - the warrior, i.e. there should not be a warrior in slot 🇦, behind an archer in slot 🇧,
 - the zombie, i.e. there should not be a zombie in the same dungeon as an archer.
 
+These remarks are not surprising if we consider the rules of Dungleon.
+
+In this example, the positive scores are even, except for the villager, for whom the score is almost zero.
+
+This means that the chance to have a villager in slot 🇦, behind an archer in slot 🇧.
+This is a surprising discovery as there is no rule which would prevent this situation from happening.
+
 ![Image](img/results/predict_A/view.png)
 
 ```
