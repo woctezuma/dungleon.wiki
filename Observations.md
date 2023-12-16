@@ -166,4 +166,14 @@ However, the presence of a coin in 🇨 makes it unlikely to have a chest in �
 
 ![Image](img/results/predict_E/C_view_coin_focus.png)
 
-🇦 🇧 🇨 🇩 🇪
+## To predict 🇦/🇧
+
+### Using 🇦
+
+### Using 🇧
+
+## To predict 🇦/🇧/🇨/🇩/🇪 
+
+### Using 🇦
+
+### Using 🇪 
