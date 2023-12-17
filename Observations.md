@@ -292,11 +292,11 @@ Additionally:
 ```
 
 So:
-- the thief :th: and the mage :ma: don't bode well together. 💔
-- the villager :vi: and the mage :ma: don't bode well together, irrespective of the order 🇦/🇧. 💔
+- the thief `:th:` and the mage `:ma:` don't bode well together. 💔
+- the villager `:vi:` and the mage :ma: don't bode well together, irrespective of the order 🇦/🇧. 💔
 - a villager in 🇦 is rarely followed by an archer in 🇧. 💔
 - a villager in 🇧 is rarely in front of a zombie in 🇦. 💔
-- the chest :ch: and the zombie :zo: don't bode well together, irrespective of the order 🇦/🇧. 💔
+- the chest `:ch:` and the zombie `:zo:` don't bode well together, irrespective of the order 🇦/🇧. 💔
 
 Moreover:
 ```
@@ -311,7 +311,7 @@ Moreover:
 :fr: :ch: x21
 ```
 
-Given that :sk: does not have much constraint, I would have expected the couple `:fr: :sk:` to appear more often.
+Given that `:sk:` does not have much constraint, I would have expected the couple `:fr: :sk:` to appear more often.
 
 Funnily, the same happens with the couple `:or: :fr:`.
 ```
@@ -326,5 +326,5 @@ Funnily, the same happens with the couple `:or: :fr:`.
 ```
 
 So, the following characters don't bode well together, where the order matters:
-- :fr:💔 :sk: to the right of the frog,
-- :or:💔 :fr: to the right of the orc.
+- `:fr: 💔 :sk:` to the right of the frog,
+- `:or: 💔 :fr:` to the right of the orc.
