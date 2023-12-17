@@ -252,3 +252,14 @@ However, the high value for the relic is difficult to understand: two relics are
 As expected, the presence of an orc (green) in 🇪 leads to a prediction of a goblin (pink) in the dungeon, and vice-versa, as the two monsters arise together (except if there is a mage to transform one of them into a frog).
 
 ![Image](img/results/predict_ABCDE/E_goblin_orc.png)
+
+## Manual
+
+Here are a few manual observations based on manual counts (`<Ctr+F>`) of some situations.
+
+When there is a villager, the most common cases are:
+- `:ar: :vi` archer villager,
+- `:vi: :wa:` villager warrior,
+- `:vi: :zo:` villager zombie.
+
+The pair `:vi: :zo:` in 🇦🇧 is more common than both pairs `:vi: :ma:` and `:ma: :vi:` combined.
