@@ -263,3 +263,30 @@ When there is a villager, the most common cases are:
 - `:vi: :zo:` villager zombie.
 
 The pair `:vi: :zo:` in 🇦🇧 is more common than both pairs `:vi: :ma:` and `:ma: :vi:` combined.
+
+Additionally:
+```
+🇦   🇧   Counts
+:ki: :ma: x8
+:ki: :ar: x12
+:ki: :wa: x11
+:ki: :zo: x6
+:th: :ma: x4
+:th: :ar: x9
+:th: :wa: x9
+:th: :zo: x9
+:vi: :ma: x4
+:vi: :ar: x5
+:vi: :wa: x14
+:vi: :zo:x10
+:ma: :vi:x3
+:ar: :vi:x17
+:zo: :vi:x5
+:ch: :ma: x10
+:ch: :ar: x18
+:ch: :wa: x8
+:ch: :zo: x3
+:ma: :ch: x4
+:ar: :ch: x12
+:zo: :ch: none
+```
