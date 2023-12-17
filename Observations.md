@@ -266,7 +266,7 @@ The pair `:vi: :zo:` in 🇦🇧 is more common than both pairs `:vi: :ma:` and 
 
 Additionally:
 ```
-🇦   🇧   Counts
+🇦    🇧   Counts
 :ki: :ma: x8
 :ki: :ar: x12
 :ki: :wa: x11
@@ -278,10 +278,10 @@ Additionally:
 :vi: :ma: x4
 :vi: :ar: x5
 :vi: :wa: x14
-:vi: :zo:x10
-:ma: :vi:x3
-:ar: :vi:x17
-:zo: :vi:x5
+:vi: :zo: x10
+:ma: :vi: x3
+:ar: :vi: x17
+:zo: :vi: x5
 :ch: :ma: x10
 :ch: :ar: x18
 :ch: :wa: x8
@@ -290,3 +290,41 @@ Additionally:
 :ar: :ch: x12
 :zo: :ch: none
 ```
+
+So:
+- the thief :th: and the mage :ma: don't bode well together. 💔
+- the villager :vi: and the mage :ma: don't bode well together, irrespective of the order 🇦/🇧. 💔
+- a villager in 🇦 is rarely followed by an archer in 🇧. 💔
+- a villager in 🇧 is rarely in front of a zombie in 🇦. 💔
+- the chest :ch: and the zombie :zo: don't bode well together, irrespective of the order 🇦/🇧. 💔
+
+Moreover:
+```
+:fr: :sk: x4 ⁉️
+:fr: :wi: x5
+:fr: :ne: x6
+:fr: :go: x10
+:fr: :or: x10
+:fr: :sp: x13
+:fr: :co: x14
+:fr: :ba: x16
+:fr: :ch: x21
+```
+
+Given that :sk: does not have much constraint, I would have expected the couple `:fr: :sk:` to appear more often.
+
+Funnily, the same happens with the couple `:or: :fr:`.
+```
+:sk: :fr: x8
+:ne: :fr: x8
+:go: :fr: x9
+:or: :fr: x5 ⁉️ 
+:sp: :fr: x12
+:co: :fr: x13
+:ba: :fr: x17
+:ch: :fr: x16
+```
+
+So, the following characters don't bode well together, where the order matters:
+- :fr:💔 :sk: to the right of the frog,
+- :or:💔 :fr: to the right of the orc.
