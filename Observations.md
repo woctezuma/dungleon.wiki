@@ -331,7 +331,7 @@ So, the following characters don't bode well together, where the order matters:
 
 Overall, for heroes in slot 🇧:
 ```
-:regional_indicator_a: :regional_indicator_b: # 
+🇦 🇧 # 
 :ar: :wa: x26
 :vi: :wa: x14
 :ki: :wa: x11
@@ -341,17 +341,16 @@ Overall, for heroes in slot 🇧:
 :co: :wa: x5
 ```
 ```
-:regional_indicator_a: :regional_indicator_b: #
+🇦 🇧 # 
 :ki: :ar: x12
 :ma: :ar: x9
 :th: :ar: x9
 :ch: :ar: x8
 :co: :ar: x5
 :vi: :ar: x5
-:regional_indicator_a: :regional_indicator_b: # 
 ```
 ```
-:regional_indicator_a: :regional_indicator_b: # 
+🇦 🇧 # 
 :ar: :ma: x16
 :ki: :ma: x8
 :ch: :ma: x7
@@ -359,12 +358,14 @@ Overall, for heroes in slot 🇧:
 :fr: :ma: x5
 :th: :ma: x4
 :vi: :ma: x4
+:fr: :zo: x1
 ```
 ```
-:regional_indicator_a: :regional_indicator_b: # 
+🇦 🇧 # 
 :vi: :zo: x10
 :th: :zo: x9
 :ki: :zo: x6
 :co: :zo: x3
 :ch: :zo: x1
+:fr: :zo: x1
 ```
