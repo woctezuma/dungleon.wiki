@@ -358,7 +358,6 @@ Overall, for heroes in slot 🇧:
 :fr: :ma: x5
 :th: :ma: x4
 :vi: :ma: x4
-:fr: :zo: x1
 ```
 ```
 🇦 🇧 # 
