@@ -292,7 +292,7 @@ Additionally:
 ```
 
 So:
-- the thief `:th:` and the mage `:ma:` don't bode well together. 💔
+- the thief `:th:` and the mage `:ma:` don't bode well together 💔, unless you count the transformations (frog, zombie), in which case ❤️.
 - the villager `:vi:` and the mage `:ma:` don't bode well together, irrespective of the order 🇦/🇧. 💔
 - a villager in 🇦 is rarely followed by an archer in 🇧. 💔
 - a villager in 🇧 is rarely in front of a zombie in 🇦. 💔
