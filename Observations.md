@@ -282,10 +282,10 @@ Additionally:
 :ma: :vi: x3 💔
 :ar: :vi: x17 🚀
 :zo: :vi: x5 💔
-:ch: :ma: x10
+:ch: :ma: x7
 :ch: :ar: x8
-:ch: :wa: x8
-:ch: :zo: x3 💔
+:ch: :wa: x6
+:ch: :zo: x1 💔
 :ma: :ch: x4
 :ar: :ch: x12
 :zo: :ch: none 💔
